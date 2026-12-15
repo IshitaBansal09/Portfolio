@@ -136,7 +136,7 @@ export default function Hero() {
               </a>
               <div className="h-4 w-px bg-gray-700" />
               <span className="text-gray-500 text-sm">
-                NIT Hamirpur · B.Tech EE
+                NIT Hamirpur · B.Tech
               </span>
             </div>
           </div>

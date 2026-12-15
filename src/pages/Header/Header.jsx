@@ -6,15 +6,17 @@ import {
   FaEnvelope,
   FaLaptopCode,
   FaUser,
+  FaBriefcase,
 } from "react-icons/fa";
 
 const navLinks = [
-  { id: "home",      icon: FaHome,         text: "Home"      },
-  { id: "about",     icon: FaUser,         text: "About"     },
-  { id: "skills",    icon: FaCode,         text: "Skills"    },
-  { id: "education", icon: FaGraduationCap,text: "Education" },
-  { id: "projects",  icon: FaLaptopCode,   text: "Projects"  },
-  { id: "contact",   icon: FaEnvelope,     text: "Contact"   },
+  { id: "home",       icon: FaHome,         text: "Home"       },
+  { id: "about",      icon: FaUser,         text: "About"      },
+  { id: "skills",     icon: FaCode,         text: "Skills"     },
+  { id: "experience", icon: FaBriefcase,    text: "Experience" },
+  { id: "education",  icon: FaGraduationCap,text: "Education"  },
+  { id: "projects",   icon: FaLaptopCode,   text: "Projects"   },
+  { id: "contact",    icon: FaEnvelope,     text: "Contact"    },
 ];
 
 export default function Header() {

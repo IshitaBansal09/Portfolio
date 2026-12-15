@@ -73,8 +73,8 @@ export default function Footer() {
               <a href="mailto:bansalishita59@gmail.com" className="block hover:text-white transition-colors">
                 bansalishita59@gmail.com
               </a>
-              <p>Hamirpur, Himachal Pradesh</p>
-              <p>NIT Hamirpur · B.Tech EE · 2023–2027</p>
+              <p>Shimla, Himachal Pradesh</p>
+              <p>NIT Hamirpur · B.Tech · 2023–2027</p>
             </div>
           </div>
         </div>
@@ -82,7 +82,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-gray-800/60 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-gray-500 text-xs">
-            © {new Date().getFullYear()} Ishita Bansal. Built with React + Tailwind CSS.
+            © {new Date().getFullYear()} Ishita Bansal.
           </p>
           <button
             onClick={scrollTop}

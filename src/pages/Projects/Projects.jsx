@@ -7,6 +7,17 @@ import { HiExternalLink } from "react-icons/hi";
 
 const projects = [
   {
+    title: "HireLens",
+    subtitle: "Job Preparation Platform",
+    description:
+      "Built a full-stack AI-powered platform that analyzes resumes against job descriptions to identify skill gaps and provide personalized career insights. Integrated the Gemini API to generate personalized resume feedback, job-specific recommendations, and interview questions, with JWT and bcrypt securing user authentication.",
+    image: "/hirelens.png",
+    color: "#0F9D78",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "Gemini AI API", "JWT", "bcrypt"],
+    githubLink: "https://github.com/IshitaBansal09/HireLens",
+    liveLink: "https://hirelens-v2.vercel.app",
+  },
+  {
     title: "SmartLearn Hub",
     subtitle: "AI-Powered Learning Platform",
     description:
