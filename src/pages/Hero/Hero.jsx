@@ -26,7 +26,7 @@ const code = `const profile = {
   stack:   ["React", "Next.js", "Node.js",
             "Express", "PostgreSQL", "MongoDB"],
   cloud:   ["AWS ECS", "AWS S3", "Docker"],
-  dsa:     "400+ problems solved",
+  dsa:     "600+ problems solved",
 
   hardWorker:    true,
   quickLearner:  true,

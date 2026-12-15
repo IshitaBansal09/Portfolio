@@ -5,7 +5,7 @@ import { Cloud, Database, Trophy, Layers } from "lucide-react";
 
 const stats = [
   { label: "Projects Built",  value: "3+",   icon: Layers,  color: "text-blue-400",   bg: "bg-blue-400/10"   },
-  { label: "DSA Problems",    value: "400+",  icon: Trophy,  color: "text-teal-400",   bg: "bg-teal-400/10"   },
+  { label: "DSA Problems",    value: "600+",  icon: Trophy,  color: "text-teal-400",   bg: "bg-teal-400/10"   },
   { label: "Technologies",    value: "15+",   icon: Database,color: "text-purple-400", bg: "bg-purple-400/10" },
   { label: "Cloud Platform",  value: "AWS",   icon: Cloud,   color: "text-orange-400", bg: "bg-orange-400/10" },
 ];
