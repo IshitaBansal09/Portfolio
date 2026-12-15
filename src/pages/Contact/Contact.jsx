@@ -127,7 +127,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 uppercase tracking-wider mb-0.5">Location</p>
-                  <p className="text-gray-200 text-sm">Hamirpur, Himachal Pradesh</p>
+                  <p className="text-gray-200 text-sm">Shimla, Himachal Pradesh</p>
                 </div>
               </div>
             </div>
